@@ -1,0 +1,32 @@
+//Prime numbers are always positive integers (greater than 1).
+//**PRIME NUMBERS -** A Number is divisible by only 1 And itself
+// Which contains only 2-Factors...
+
+import java.util.*;
+class Main
+{
+	static Scanner sc = new Scanner(System.in);
+
+//1--> Checking given number is Prime or Not...
+	static void prime1(int a)
+	{
+		if(a>0)
+		{
+			int factorcount=0;
+			for(int i=1;i<=a;i++)
+			{
+				if(a%i==0)
+				{
+			   	   factorcount++;
+				}
+			}
+			if(factorcount==2)
+		   	   System.out.println("Given Number is **PRIME**.");
+			else
+		     	   System.out.println("Given Number is **NOT-PRIME**.");
+		}
+		else
+		  System.out.println("Invalid-Input.");
+	}
+//2--> 
+}
